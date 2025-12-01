@@ -29,5 +29,5 @@ Demonstrates object-oriented programming using ES6 classes, inheritance, prototy
 
 ## Credits
 
-###Stephanie Pretell### ✧ R2H Cohort 18
+**Stephanie Pretell** ✧ R2H Cohort 18
 LinkedIn: https://www.linkedin.com/in/stephaniepretell/
